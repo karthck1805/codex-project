@@ -1,0 +1,17 @@
+const router = require('express').Router();
+const c = require('../controllers/adminController');
+const { protect, authorize } = require('../middleware/authMiddleware');
+router.use(protect, authorize('ADMIN', 'SUPER_ADMIN'));
+router.get('/users', c.getUsers);
+router.patch('/users/:id/toggle-block', c.toggleUserBlock);
+router.patch('/stock/:id', c.updateStock);
+router.get('/billing/daily', c.dailyBilling);
+router.get('/finance/report', c.financeReport);
+router.post('/finance/expense', c.addExpense);
+router.get('/news', c.getNews);
+router.post('/news', c.createNews);
+router.put('/news/:id', c.updateNews);
+router.delete('/news/:id', c.deleteNews);
+router.get('/theme', c.getTheme);
+router.put('/theme', c.updateTheme);
+module.exports = router;

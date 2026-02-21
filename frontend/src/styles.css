@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-white text-gray-900; }
+body.theme-summer { @apply bg-yellow-50 text-yellow-950; }
+body.theme-winter { @apply bg-blue-50 text-blue-950; }
+body.theme-monsoon { @apply bg-gray-100 text-gray-900; }
+body.festival-deepavali { box-shadow: inset 0 0 100px #f59e0b22; }
+body.festival-pongal { background-image: linear-gradient(to bottom right, #fff7ed, #ffedd5); }
+body.festival-ramzan { box-shadow: inset 0 0 100px #16a34a22; }
+body.festival-christmas { box-shadow: inset 0 0 100px #dc262622; }

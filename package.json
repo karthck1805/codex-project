@@ -1,0 +1,14 @@
+{
+  "name": "hotel-thalapathy-biriyani",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["frontend", "server"],
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace frontend\"",
+    "build": "npm run build --workspace frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
